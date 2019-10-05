@@ -1,4 +1,4 @@
-Historical Flavor Mod was created by [u/sighpiepies](https://www.reddit.com/user/sighpiepies).
+Historical Flavor Mod was created by [u/sighpiepies](https://www.reddit.com/user/sighpiepies) as a standalone mod based on [Historical Project Mod](https://github.com/arkhometha/Historical-Project-Mod)
 
 ## Installation Instructions
 1. Click this [link](https://github.com/SighPie/HFM/archive/Development.zip)
