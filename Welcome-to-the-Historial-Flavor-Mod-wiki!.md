@@ -1,4 +1,3 @@
-# Welcome to the Historial Flavor Mod wiki!
 Historical Flavor Mod was created by [u/sighpiepies](https://www.reddit.com/user/sighpiepies).
 
 ## Installation Instructions
