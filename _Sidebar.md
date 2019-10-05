@@ -1,2 +1,2 @@
-# [HFM Wiki](https://github.com/SighPie/HFM/wiki/HFM-Wiki)
+# [HFM Wiki](https://github.com/SighPie/HFM/wiki)
 # Mini Mods
