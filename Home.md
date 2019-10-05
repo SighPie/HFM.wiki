@@ -13,5 +13,5 @@ Various minimods have been made for HFM to fill things that the developer has no
 ### Cosmetic Mini Mods
 Cosmetic mini mods don't alter gameplay, only cosmetics such as flags, maps style, flag frames, and country colors.
 
-### Flavour Mini Mods
+### [Flavour Mini Mods](https://github.com/SighPie/HFM/wiki/Flavour-Mini-Mods)
 Flavour mini mods add things that **do** alter gameplay, such as events, decisions, cultures, etc.
